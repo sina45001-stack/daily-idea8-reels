@@ -1,0 +1,38 @@
+{
+  "id": "005-quick-commerce-darkstores",
+  "handle": "@daily.idea8",
+  "scenes": [
+    {
+      "accent": "gold",
+      "headline": "10-MIN DELIVERY BOOM!",
+      "subheadline": "India mein 5,026+ dark stores!",
+      "big_stat": "₹1.08 Lakh Cr",
+      "badge": "40% YoY Growth (2x overall e-commerce!)",
+      "narration": "इंडिया में दस मिनट डिलीवरी अब एक लाख करोड़ का बिज़नेस बन चुकी है!",
+      "source": "Source: Equirus Report (July 2026) via ET Retail"
+    },
+    {
+      "accent": "cyan",
+      "headline": "IMPULSE BUYING MAGIC",
+      "subheadline": "Real Quick Commerce Numbers (2026)",
+      "rows": [
+        {"label": "Combined Dark Stores", "value": "5,026+", "tone": "cyan"},
+        {"label": "Avg Order Value", "value": "₹350–₹600", "tone": "gold"},
+        {"label": "Impulse Orders", "value": "~65%", "tone": "emerald"}
+      ],
+      "badge": "2-4 km radius = 10 min delivery!",
+      "narration": "पाँच हज़ार से ज़्यादा डार्क स्टोर्स से करीब पैंसठ प्रतिशत ऑर्डर बिना सोचे तुरंत आते हैं।",
+      "source": "Sources: Equirus (May 2026) & Base.com 2026"
+    },
+    {
+      "accent": "emerald",
+      "headline": "SPEED = HABIT!",
+      "subheadline": "Daily Business Case Study",
+      "cta": "FOLLOW @daily.idea8",
+      "comment_hook": "10-min delivery ya local kirana? Comment!",
+      "narration": "स्पीड अब लग्ज़री नहीं, आदत है। डेली केस स्टडी के लिए फ़ॉलो करें डेली डॉट आइडिया आठ!",
+      "source": "Follow @daily.idea8"
+    }
+  ],
+  "caption": "10-Min Delivery Boom: ₹1.08 Lakh Crore market growing 40% YoY! ⚡🛒\n\n• 5,026+ dark stores (Blinkit, Instamart & Zepto combined, May 2026)\n• Avg order value: ₹350–₹600\n• ~65% orders are impulse buys!\n\nAap 10-min delivery use karte ho ya local kirana? Comment karo! 👇\nFollow @daily.idea8 for daily Indian business case studies 🚀\n\n📊 Sources: Equirus Report (July 2026) via ET Retail & Base.com 2026.\n\n#QuickCommerce #Blinkit #Zepto #Instamart #StartupIndia #BusinessCaseStudy #DailyIdea8 #ReelsIndia"
+}

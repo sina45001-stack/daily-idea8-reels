@@ -1,0 +1,67 @@
+name: Auto-Publish Instagram Reel (@daily.idea8)
+
+on:
+  schedule:
+    # 8:00 AM, 12:00 PM, and 6:00 PM IST (UTC+5:30 => 02:30, 06:30, 12:30 UTC)
+    - cron: '30 2,6,12 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run (skip live Instagram publish)'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+jobs:
+  build_and_publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install ffmpeg, Noto fonts, Pillow, and gTTS
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core
+          pip install -q pillow gTTS
+
+      - name: Build next 15-20s Reel from specs if queue is empty
+        run: python3 scripts/build_short_reel.py --build-next
+
+      - name: Commit newly rendered Reel so Meta Graph API can fetch public HTTPS URL
+        run: |
+          git config user.name "daily-idea8-bot"
+          git config user.email "bot@daily-idea8.local"
+          if [ -n "$(git status --porcelain queue/)" ]; then
+            git add queue/
+            git commit -m "chore: render next 15-20s Reel for @daily.idea8"
+            git push
+          else
+            echo "No new Reel needed rendering."
+          fi
+
+      - name: Publish next unposted Reel to @daily.idea8 via Meta Graph API
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: python3 scripts/publish_instagram.py
+
+      - name: Commit updated posted.json
+        run: |
+          git config user.name "daily-idea8-bot"
+          git config user.email "bot@daily-idea8.local"
+          if [ -n "$(git status --porcelain posted.json)" ]; then
+            git add posted.json
+            git commit -m "chore: record published Instagram Reel"
+            git push
+          else
+            echo "No changes to posted.json."
+          fi

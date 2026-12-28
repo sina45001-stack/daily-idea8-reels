@@ -1,0 +1,38 @@
+{
+  "id": "006-cod-rto-trap",
+  "handle": "@daily.idea8",
+  "scenes": [
+    {
+      "accent": "coral",
+      "headline": "58% COD RETURNS!",
+      "subheadline": "D2C brands ka sabse bada loss trap",
+      "big_stat": "58%",
+      "badge": "Festive Peak COD Return Rate!",
+      "narration": "क्या पता है? फेस्टिव सीज़न में कैश ऑन डिलीवरी के अट्ठावन प्रतिशत ऑर्डर वापस लौट जाते हैं!",
+      "source": "Source: Unicommerce India D2C Report (Apr 2026)"
+    },
+    {
+      "accent": "gold",
+      "headline": "INDIA D2C REALITY",
+      "subheadline": "410M+ shipments tracked (FY26)",
+      "rows": [
+        {"label": "D2C Brands Tracked", "value": "6,000+", "tone": "cyan"},
+        {"label": "Order Volume Growth", "value": "+34%", "tone": "emerald"},
+        {"label": "COD Return (Peak)", "value": "58%", "tone": "coral"}
+      ],
+      "badge": "Prepaid = Half the loss!",
+      "narration": "छह हज़ार ब्रांड्स के डेटा में ऑर्डर चौंतीस प्रतिशत बढ़े, पर रिटर्न से मार्जिन टूट जाता है।",
+      "source": "Source: Unicommerce India D2C Report 2026"
+    },
+    {
+      "accent": "emerald",
+      "headline": "PREPAID = PROFIT!",
+      "subheadline": "Daily Business Case Study",
+      "cta": "FOLLOW @daily.idea8",
+      "comment_hook": "Aap COD order karte ho ya UPI prepaid?",
+      "narration": "स्मार्ट ब्रांड्स प्रीपेड पर डिस्काउंट देते हैं। फ़ॉलो करें डेली डॉट आइडिया आठ!",
+      "source": "Follow @daily.idea8"
+    }
+  ],
+  "caption": "58% COD Return Rate at festive peak — Indian D2C brands ka sabse bada silent loss! 📦❌\n\nUnicommerce India D2C Report 2026 (410M+ shipments, 6,000+ brands):\n• Order volume growth: +34%\n• COD return rate (festive peak): 58%!\n\nAap online shopping COD karte ho ya UPI prepaid? Comment! 👇\nFollow @daily.idea8 for daily Indian business case studies 🚀\n\n📊 Source: Unicommerce India D2C Report (Apr 2026).\n\n#D2CIndia #EcommerceIndia #StartupIndia #BusinessCaseStudy #COD #DailyIdea8 #ReelsIndia"
+}
